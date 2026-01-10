@@ -4,8 +4,8 @@ import requests
 import pandas as pd  # Ensure pandas is imported note: This error originates from a subprocess, and is likely not a problem with pip.
 
 # Load the movie data and similarity matrix
-movies_dict = pickle.load(open(r'D:\1.Manchine learning\Movie recomendation\ML_Model\movies_dict.pkl', 'rb'))
-movies = pd.DataFrame(movies_dict)  # Convert dictionary to DataFrame
+movies_disct = pickle.load(open(r'D:\1.Manchine learning\Movie recomendation\ML_Model\movies_disct.pkl', 'rb'))
+movies = pd.DataFrame(movies_disct)  # Convert dictionary to DataFrame
 
 similarity = pickle.load(open(r'D:\1.Manchine learning\Movie recomendation\ML_Model\similarity.pkl', 'rb'))
 
